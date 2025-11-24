@@ -685,13 +685,51 @@ const emit = defineEmits<{
   }
 }
 
+@media (max-width: 1366px) {
+  .auth-left {
+    min-width: 55%;
+    padding: 2.5rem;
+  }
+
+  .auth-right {
+    flex: 0 0 45%;
+    padding: 1.5rem;
+  }
+
+  .brand-title {
+    font-size: 3rem;
+  }
+
+  .brand-subtitle {
+    font-size: 1.35rem;
+  }
+
+  .logo-img {
+    height: 130px;
+  }
+
+  .game-explanation {
+    max-width: 480px;
+  }
+
+  .explanation-text {
+    font-size: clamp(1rem, 0.5vw + 0.9rem, 1.15rem);
+  }
+
+  .auth-card {
+    max-width: 500px;
+  }
+}
+
 @media (max-width: 1024px) {
   .auth-left {
     min-width: 50%;
+    padding: 2rem;
   }
 
   .auth-right {
     flex: 0 0 50%;
+    padding: 1.5rem;
   }
 
   .brand-title {
@@ -699,30 +737,71 @@ const emit = defineEmits<{
   }
 
   .brand-subtitle {
-    font-size: 1.25rem;
+    font-size: 1.2rem;
+  }
+
+  .logo-img {
+    height: 110px;
+  }
+
+  .game-explanation {
+    max-width: 440px;
+  }
+
+  .explanation-text {
+    font-size: clamp(0.95rem, 0.5vw + 0.85rem, 1.1rem);
+    line-height: 1.7;
+  }
+
+  .form-title {
+    font-size: 1.85rem;
+  }
+
+  .form-subtitle {
+    font-size: 0.95rem;
+  }
+
+  .form-input {
+    padding: 0.95rem 1.15rem;
+    font-size: 0.98rem;
+  }
+
+  .submit-button {
+    padding: 1.15rem 1.85rem;
+    font-size: 1.05rem;
+  }
+
+  .google-button {
+    padding: 1.15rem 1.85rem;
+    font-size: 1.05rem;
   }
 }
 
 @media (max-width: 768px) {
   .auth-screen {
     flex-direction: column-reverse;
+    min-height: 100vh;
   }
 
   .auth-left {
     min-width: 100%;
-    min-height: 40vh;
-    padding: 2rem;
+    min-height: auto;
+    padding: 2rem 1.5rem;
   }
 
   .auth-right {
     flex: 0 0 auto;
-    min-height: 60vh;
+    min-height: auto;
     padding: 2rem 1.5rem;
     box-shadow: none;
   }
 
   .brand-icon {
-    font-size: 3rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .logo-img {
+    height: 90px;
   }
 
   .brand-title {
@@ -731,61 +810,315 @@ const emit = defineEmits<{
 
   .brand-subtitle {
     font-size: 1rem;
+    max-width: 400px;
+  }
+
+  .game-explanation {
+    margin-top: 1.5rem;
+    max-width: 100%;
+  }
+
+  .gradient-title {
+    font-size: clamp(1.4rem, 1.2vw + 1rem, 1.75rem);
+    margin-bottom: 1rem;
+  }
+
+  .explanation-text {
+    font-size: clamp(0.95rem, 0.5vw + 0.85rem, 1.05rem);
+    line-height: 1.65;
+    margin-bottom: 0.85rem;
   }
 
   .form-title {
-    font-size: 1.75rem;
+    font-size: 1.65rem;
+  }
+
+  .form-subtitle {
+    font-size: 0.9rem;
   }
 
   .auth-card {
     max-width: 100%;
   }
 
+  .auth-form {
+    gap: 1.75rem;
+  }
+
+  .input-group {
+    margin-bottom: 0.9rem;
+  }
+
+  .form-input {
+    padding: 0.9rem 1.1rem;
+    font-size: 0.95rem;
+  }
+
+  .input-with-icon {
+    padding-right: 42px;
+  }
+
+  .field-icon-svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .submit-button {
+    padding: 1.1rem 1.75rem;
+    font-size: 1rem;
+  }
+
+  .google-button {
+    padding: 1.1rem 1.75rem;
+    font-size: 1rem;
+  }
+
+  .google-icon {
+    width: 20px;
+    height: 20px;
+  }
+
   .shape-1,
   .shape-2,
   .shape-3 {
-    width: 200px;
-    height: 200px;
+    width: 180px;
+    height: 180px;
   }
 }
 
-@media (max-width: 480px) {
+@media (max-width: 640px) {
   .auth-left {
-    padding: 1.5rem;
-    min-height: 35vh;
+    padding: 1.75rem 1.25rem;
   }
 
   .auth-right {
-    padding: 1.5rem 1rem;
+    padding: 1.75rem 1.25rem;
   }
 
-  .brand-icon {
-    font-size: 2.5rem;
+  .logo-img {
+    height: 80px;
   }
 
   .brand-title {
-    font-size: 1.75rem;
+    font-size: 1.85rem;
   }
 
   .brand-subtitle {
-    font-size: 0.9rem;
+    font-size: 0.95rem;
+  }
+
+  .game-explanation {
+    margin-top: 1.25rem;
+  }
+
+  .gradient-title {
+    font-size: clamp(1.3rem, 1.1vw + 0.9rem, 1.6rem);
+  }
+
+  .explanation-text {
+    font-size: clamp(0.9rem, 0.4vw + 0.8rem, 1rem);
+    line-height: 1.6;
   }
 
   .form-title {
     font-size: 1.5rem;
   }
 
-  .form-input {
-    padding: 0.875rem 1rem;
-  }
-
-  .submit-button {
-    padding: 1rem 1.5rem;
-    font-size: 1rem;
+  .form-subtitle {
+    font-size: 0.875rem;
   }
 
   .auth-form {
     gap: 1.5rem;
+  }
+
+  .input-group {
+    margin-bottom: 0.8rem;
+  }
+
+  .input-label {
+    font-size: 0.875rem;
+  }
+
+  .form-input {
+    padding: 0.85rem 1rem;
+    font-size: 0.925rem;
+  }
+
+  .submit-button {
+    padding: 1rem 1.5rem;
+    font-size: 0.975rem;
+  }
+
+  .google-button {
+    padding: 1rem 1.5rem;
+    font-size: 0.975rem;
+  }
+
+  .shape-1,
+  .shape-2,
+  .shape-3 {
+    width: 150px;
+    height: 150px;
+  }
+}
+
+@media (max-width: 480px) {
+  .auth-left {
+    padding: 1.5rem 1rem;
+  }
+
+  .auth-right {
+    padding: 1.5rem 1rem;
+  }
+
+  .logo-img {
+    height: 70px;
+  }
+
+  .brand-title {
+    font-size: 1.65rem;
+  }
+
+  .brand-subtitle {
+    font-size: 0.875rem;
+  }
+
+  .game-explanation {
+    margin-top: 1rem;
+  }
+
+  .gradient-title {
+    font-size: clamp(1.2rem, 1vw + 0.85rem, 1.45rem);
+    margin-bottom: 0.85rem;
+  }
+
+  .title-icon {
+    font-size: 1.65rem;
+  }
+
+  .explanation-text {
+    font-size: clamp(0.875rem, 0.4vw + 0.75rem, 0.95rem);
+    line-height: 1.55;
+    margin-bottom: 0.75rem;
+  }
+
+  .form-title {
+    font-size: 1.35rem;
+  }
+
+  .form-subtitle {
+    font-size: 0.825rem;
+  }
+
+  .auth-form {
+    gap: 1.35rem;
+  }
+
+  .input-group {
+    margin-bottom: 0.7rem;
+  }
+
+  .input-label {
+    font-size: 0.85rem;
+  }
+
+  .form-input {
+    padding: 0.8rem 0.95rem;
+    font-size: 0.9rem;
+  }
+
+  .input-with-icon {
+    padding-right: 40px;
+  }
+
+  .input-icon {
+    right: 10px;
+  }
+
+  .field-icon-svg {
+    width: 19px;
+    height: 19px;
+  }
+
+  .submit-button {
+    padding: 0.95rem 1.35rem;
+    font-size: 0.95rem;
+  }
+
+  .google-button {
+    padding: 0.95rem 1.35rem;
+    font-size: 0.95rem;
+  }
+
+  .google-icon {
+    width: 18px;
+    height: 18px;
+  }
+
+  .google-text {
+    font-size: 0.875rem;
+  }
+
+  .shape-1,
+  .shape-2,
+  .shape-3 {
+    width: 120px;
+    height: 120px;
+  }
+}
+
+@media (max-width: 360px) {
+  .auth-left {
+    padding: 1.25rem 0.85rem;
+  }
+
+  .auth-right {
+    padding: 1.25rem 0.85rem;
+  }
+
+  .logo-img {
+    height: 60px;
+  }
+
+  .brand-title {
+    font-size: 1.5rem;
+  }
+
+  .brand-subtitle {
+    font-size: 0.825rem;
+  }
+
+  .gradient-title {
+    font-size: clamp(1.1rem, 0.9vw + 0.8rem, 1.3rem);
+  }
+
+  .explanation-text {
+    font-size: clamp(0.825rem, 0.3vw + 0.7rem, 0.9rem);
+    line-height: 1.5;
+  }
+
+  .form-title {
+    font-size: 1.25rem;
+  }
+
+  .auth-form {
+    gap: 1.2rem;
+  }
+
+  .form-input {
+    padding: 0.75rem 0.85rem;
+    font-size: 0.875rem;
+  }
+
+  .submit-button {
+    padding: 0.875rem 1.2rem;
+    font-size: 0.9rem;
+  }
+
+  .google-button {
+    padding: 0.875rem 1.2rem;
+    font-size: 0.9rem;
   }
 }
 

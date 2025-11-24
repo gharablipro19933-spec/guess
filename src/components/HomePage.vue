@@ -1001,6 +1001,103 @@ async function handleOtpSuccess() {
   animation: pulse-glow 4s ease-in-out infinite;
 }
 
+@media (max-width: 1366px) {
+  .landing-page {
+    padding: 2rem 1.5rem;
+  }
+
+  .hero-section {
+    max-width: 800px;
+    margin-bottom: 1.75rem;
+  }
+
+  .game-title {
+    font-size: clamp(2.5rem, 3.5vw + 1.5rem, 3.5rem);
+  }
+
+  .game-subtitle {
+    font-size: clamp(1.1rem, 0.8vw + 0.95rem, 1.35rem);
+  }
+
+  .themes-grid {
+    gap: 1.5rem;
+  }
+
+  .theme-card {
+    padding: 2rem 1.75rem;
+  }
+
+  .welcome-card,
+  .auth-card {
+    padding: 2.5rem 2rem;
+  }
+
+  .accordion-container {
+    max-width: 650px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .landing-page {
+    padding: 1.75rem 1.25rem;
+  }
+
+  .hero-section {
+    max-width: 700px;
+    margin-bottom: 1.5rem;
+  }
+
+  .game-title {
+    font-size: clamp(2.25rem, 3vw + 1.25rem, 3rem);
+    letter-spacing: -1px;
+  }
+
+  .game-subtitle {
+    font-size: clamp(1rem, 0.7vw + 0.85rem, 1.25rem);
+  }
+
+  .themes-grid {
+    gap: 1.35rem;
+  }
+
+  .theme-card {
+    padding: 1.85rem 1.5rem;
+  }
+
+  .theme-icon {
+    font-size: clamp(2.5rem, 1.8vw + 1.8rem, 3.5rem);
+  }
+
+  .theme-name {
+    font-size: clamp(1.35rem, 1.2vw + 1rem, 1.75rem);
+  }
+
+  .theme-description {
+    font-size: clamp(0.95rem, 0.5vw + 0.85rem, 1.1rem);
+  }
+
+  .difficulty-buttons {
+    gap: 1.5rem;
+  }
+
+  .level-card-inner {
+    padding: 2.25rem 1.85rem;
+  }
+
+  .welcome-card,
+  .auth-card {
+    padding: 2.25rem 1.85rem;
+  }
+
+  .accordion-header {
+    padding: 1.15rem 1.5rem;
+  }
+
+  .accordion-body {
+    padding: 1.5rem;
+  }
+}
+
 @media (max-width: 768px) {
   .floating-header-actions {
     top: 1rem;
@@ -1046,6 +1143,23 @@ async function handleOtpSuccess() {
 
   .logout-label {
     display: none;
+  }
+
+  .landing-page {
+    padding: 1.5rem 1rem;
+  }
+
+  .hero-section {
+    max-width: 100%;
+    margin-bottom: 1.25rem;
+  }
+
+  .game-title {
+    font-size: clamp(1.85rem, 2.5vw + 1rem, 2.5rem);
+  }
+
+  .game-subtitle {
+    font-size: clamp(0.95rem, 0.6vw + 0.8rem, 1.15rem);
   }
 }
 
@@ -2664,70 +2778,8 @@ async function handleOtpSuccess() {
   }
 
   .level-badge {
-
-
-    padding: 0.6rem 1.5rem;
-  }
-
-  .stat-item {
-    padding: 1.1rem 1.3rem;
-    gap: 0.7rem;
-  }
-
-  .stat-icon {
-    width: 44px;
-    height: 44px;
-  }
-
-  .stat-icon svg {
-    width: 22px;
-    height: 22px;
-  }
-
-
-
-
-
-  .level-hover-indicator {
-    padding: 0.75rem 1.1rem;
-  }
-
-  .themes-grid {
-    display: grid !important;
-    grid-template-columns: 1fr !important;
-    gap: 1.25rem !important;
-    justify-items: stretch !important;
-    max-width: 100% !important;
-    padding: 0.5rem 0 !important;
-  }
-
-  .theme-card {
-    min-height: 200px;
-    max-width: 100%;
-  }
-
-
-}
-
-@media (max-width: 640px) {
-  .themes-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .difficulty-buttons {
-    grid-template-columns: 1fr;
-    gap: 1.5rem;
-  }
-
-  .level-card-inner {
-    padding: 1.85rem 1.5rem;
-    min-height: 240px;
-    max-height: 240px;
-    gap: 1.15rem;
-  }
-
-  .level-badge {
-    padding: 0.55rem 1.35rem;
+    padding: 0.55rem 1.4rem;
+    font-size: clamp(0.9rem, 0.45vw + 0.8rem, 1.05rem);
   }
 
   .stat-item {
@@ -2745,40 +2797,162 @@ async function handleOtpSuccess() {
     height: 21px;
   }
 
+  .stat-label {
+    font-size: clamp(0.8rem, 0.35vw + 0.7rem, 0.925rem);
+  }
+
+  .stat-value {
+    font-size: clamp(0.925rem, 0.45vw + 0.8rem, 1.075rem);
+  }
+
+
 
 
 
   .level-hover-indicator {
-    padding: 0.7rem 1rem;
+    padding: 0.7rem 1.05rem;
+    font-size: clamp(0.85rem, 0.4vw + 0.75rem, 1rem);
   }
 
-  .level-hover-indicator svg {
-    width: 16px;
-    height: 16px;
+  .themes-grid {
+    display: grid !important;
+    grid-template-columns: 1fr !important;
+    gap: 1.25rem !important;
+    justify-items: stretch !important;
+    max-width: 100% !important;
+    padding: 0.5rem 0 !important;
   }
 
-  .level-corner-accent {
-    width: 16px;
-    height: 16px;
+  .theme-card {
+    min-height: 180px;
+    max-width: 100%;
+    padding: 1.75rem 1.5rem;
   }
 
-  .level-card.active .level-corner-accent {
+
+}
+
+@media (max-width: 640px) {
+  .landing-page {
+    padding: 1.25rem 0.875rem;
+  }
+
+  .hero-section {
+    margin-bottom: 1rem;
+  }
+
+  .game-title {
+    font-size: clamp(1.65rem, 2.2vw + 0.85rem, 2.25rem);
+    letter-spacing: -0.5px;
+  }
+
+  .game-subtitle {
+    font-size: clamp(0.875rem, 0.5vw + 0.75rem, 1.05rem);
+    margin-top: 0.375rem;
+  }
+
+  .themes-grid {
+    grid-template-columns: 1fr;
+    gap: 1.15rem;
+  }
+
+  .theme-card {
+    padding: 1.65rem 1.35rem;
+  }
+
+  .theme-icon {
+    font-size: clamp(2.25rem, 1.5vw + 1.6rem, 3rem);
+  }
+
+  .theme-name {
+    font-size: clamp(1.2rem, 1vw + 0.85rem, 1.5rem);
+  }
+
+  .theme-description {
+    font-size: clamp(0.875rem, 0.4vw + 0.75rem, 1rem);
+  }
+
+  .difficulty-buttons {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+
+  .level-card-inner {
+    padding: 1.65rem 1.35rem;
+    min-height: 220px;
+    max-height: 220px;
+    gap: 1rem;
+  }
+
+  .level-badge {
+    padding: 0.5rem 1.25rem;
+    font-size: clamp(0.85rem, 0.4vw + 0.75rem, 1rem);
+  }
+
+  .stat-item {
+    padding: 0.875rem 1.1rem;
+    gap: 0.6rem;
+  }
+
+  .stat-icon {
+    width: 40px;
+    height: 40px;
+  }
+
+  .stat-icon svg {
     width: 20px;
     height: 20px;
   }
 
-  .welcome-card,
-  .auth-card {
-    padding: 2rem 1.5rem;
+  .stat-label {
+    font-size: clamp(0.75rem, 0.3vw + 0.65rem, 0.875rem);
   }
 
+  .stat-value {
+    font-size: clamp(0.875rem, 0.4vw + 0.75rem, 1rem);
+  }
 
+  .level-hover-indicator {
+    padding: 0.65rem 0.95rem;
+    font-size: clamp(0.8rem, 0.35vw + 0.7rem, 0.95rem);
+  }
 
- 
+  .level-hover-indicator svg {
+    width: 15px;
+    height: 15px;
+  }
+
+  .level-corner-accent {
+    width: 15px;
+    height: 15px;
+  }
+
+  .level-card.active .level-corner-accent {
+    width: 18px;
+    height: 18px;
+  }
+
+  .welcome-card,
+  .auth-card {
+    padding: 1.75rem 1.35rem;
+  }
+
+  .welcome-icon {
+    font-size: clamp(2.5rem, 1.5vw + 1.8rem, 3.25rem);
+  }
+
+  .welcome-title {
+    font-size: clamp(1.5rem, 1.2vw + 1rem, 2rem);
+  }
+
+  .welcome-subtitle {
+    font-size: clamp(0.95rem, 0.5vw + 0.8rem, 1.15rem);
+  }
+
   .logout-button {
     top: 1rem;
     left: 1rem;
-    padding: 0.625rem 1rem;
+    padding: 0.575rem 0.95rem;
   }
 
   .logout-button .logout-text {
@@ -2786,21 +2960,22 @@ async function handleOtpSuccess() {
   }
 
   .logout-button .logout-icon svg {
-    width: 20px;
-    height: 20px;
+    width: 19px;
+    height: 19px;
   }
 
   .accordion-container {
     max-width: 100%;
-    margin: 1.5rem auto 2.5rem;
+    margin: 1.35rem auto 2.25rem;
   }
 
   .accordion-header {
-    padding: 1rem 1.25rem;
+    padding: 0.95rem 1.15rem;
   }
 
-
-
+  .accordion-title {
+    font-size: clamp(1rem, 0.6vw + 0.85rem, 1.25rem);
+  }
 
   .accordion-icon {
     width: 28px;
@@ -2808,13 +2983,200 @@ async function handleOtpSuccess() {
   }
 
   .accordion-icon svg {
+    width: 17px;
+    height: 17px;
+  }
+
+  .accordion-body {
+    padding: 1.15rem;
+    line-height: 1.65;
+    font-size: clamp(0.9rem, 0.4vw + 0.8rem, 1.05rem);
+  }
+
+  .game-input {
+    padding: 1rem 1.15rem;
+    font-size: clamp(0.95rem, 0.4vw + 0.85rem, 1.1rem);
+  }
+
+  .continue-button,
+  .game-start-button {
+    padding: 1.1rem 1.75rem;
+    font-size: clamp(1rem, 0.5vw + 0.85rem, 1.2rem);
+  }
+}
+
+@media (max-width: 480px) {
+  .landing-page {
+    padding: 1rem 0.75rem;
+  }
+
+  .game-title {
+    font-size: clamp(1.45rem, 2vw + 0.75rem, 2rem);
+  }
+
+  .game-subtitle {
+    font-size: clamp(0.8rem, 0.45vw + 0.7rem, 0.95rem);
+  }
+
+  .themes-grid {
+    gap: 1rem;
+  }
+
+  .theme-card {
+    padding: 1.5rem 1.2rem;
+  }
+
+  .theme-icon {
+    font-size: clamp(2rem, 1.3vw + 1.4rem, 2.75rem);
+  }
+
+  .theme-name {
+    font-size: clamp(1.1rem, 0.85vw + 0.75rem, 1.35rem);
+  }
+
+  .theme-description {
+    font-size: clamp(0.8rem, 0.35vw + 0.7rem, 0.95rem);
+  }
+
+  .difficulty-buttons {
+    gap: 1.1rem;
+  }
+
+  .level-card-inner {
+    padding: 1.5rem 1.2rem;
+    min-height: 200px;
+    max-height: 200px;
+    gap: 0.875rem;
+  }
+
+  .level-badge {
+    padding: 0.45rem 1.1rem;
+    font-size: clamp(0.8rem, 0.35vw + 0.7rem, 0.95rem);
+  }
+
+  .stat-item {
+    padding: 0.8rem 1rem;
+    gap: 0.55rem;
+  }
+
+  .stat-icon {
+    width: 38px;
+    height: 38px;
+  }
+
+  .stat-icon svg {
+    width: 19px;
+    height: 19px;
+  }
+
+  .welcome-card,
+  .auth-card {
+    padding: 1.5rem 1.2rem;
+  }
+
+  .welcome-icon {
+    font-size: clamp(2.25rem, 1.3vw + 1.6rem, 3rem);
+  }
+
+  .welcome-title {
+    font-size: clamp(1.35rem, 1vw + 0.9rem, 1.75rem);
+  }
+
+  .accordion-header {
+    padding: 0.875rem 1rem;
+  }
+
+  .accordion-body {
+    padding: 1rem;
+    font-size: clamp(0.85rem, 0.35vw + 0.75rem, 1rem);
+  }
+
+  .game-input {
+    padding: 0.95rem 1.05rem;
+    font-size: clamp(0.9rem, 0.35vw + 0.8rem, 1.05rem);
+  }
+
+  .continue-button,
+  .game-start-button {
+    padding: 1rem 1.5rem;
+    font-size: clamp(0.95rem, 0.45vw + 0.8rem, 1.15rem);
+  }
+}
+
+@media (max-width: 360px) {
+  .landing-page {
+    padding: 0.875rem 0.625rem;
+  }
+
+  .game-title {
+    font-size: clamp(1.3rem, 1.8vw + 0.65rem, 1.85rem);
+  }
+
+  .game-subtitle {
+    font-size: clamp(0.75rem, 0.4vw + 0.65rem, 0.9rem);
+  }
+
+  .theme-card {
+    padding: 1.35rem 1.1rem;
+  }
+
+  .theme-icon {
+    font-size: clamp(1.85rem, 1.2vw + 1.3rem, 2.5rem);
+  }
+
+  .theme-name {
+    font-size: clamp(1rem, 0.75vw + 0.7rem, 1.25rem);
+  }
+
+  .theme-description {
+    font-size: clamp(0.75rem, 0.3vw + 0.65rem, 0.9rem);
+  }
+
+  .level-card-inner {
+    padding: 1.35rem 1.1rem;
+    min-height: 185px;
+    max-height: 185px;
+  }
+
+  .level-badge {
+    padding: 0.4rem 1rem;
+    font-size: clamp(0.75rem, 0.3vw + 0.65rem, 0.9rem);
+  }
+
+  .stat-item {
+    padding: 0.75rem 0.95rem;
+  }
+
+  .stat-icon {
+    width: 36px;
+    height: 36px;
+  }
+
+  .stat-icon svg {
     width: 18px;
     height: 18px;
   }
 
+  .welcome-card,
+  .auth-card {
+    padding: 1.35rem 1.1rem;
+  }
+
+  .accordion-header {
+    padding: 0.8rem 0.95rem;
+  }
+
   .accordion-body {
-    padding: 1.25rem;
-    line-height: 1.7;
+    padding: 0.95rem;
+  }
+
+  .game-input {
+    padding: 0.875rem 1rem;
+  }
+
+  .continue-button,
+  .game-start-button {
+    padding: 0.95rem 1.35rem;
   }
 }
 
@@ -2880,21 +3242,27 @@ async function handleOtpSuccess() {
 
 @media (max-width: 640px) {
   .landing-page {
-    padding: 1.5rem;
-    padding-bottom: 4rem;
+    padding: 1.25rem 0.875rem;
+    padding-bottom: 3.5rem;
   }
 
   .themes-grid {
     grid-template-columns: 1fr;
+    gap: 1.15rem;
   }
 
   .difficulty-buttons {
     flex-direction: column;
     align-items: stretch;
+    gap: 1.25rem;
   }
 
   .difficulty-section {
-    padding-bottom: 3rem;
+    padding-bottom: 2.75rem;
+  }
+
+  .section-title {
+    font-size: clamp(1.5rem, 1.2vw + 1rem, 2rem);
   }
 }
 
@@ -3231,26 +3599,92 @@ async function handleOtpSuccess() {
 }
 
 @media (max-width: 768px) {
+  .full-page-loader {
+    padding: 1.5rem;
+  }
+
+  .loader-content {
+    gap: 2rem;
+  }
+
   .loader-content .orb-wrapper {
-    width: 110px;
-    height: 110px;
+    width: 100px;
+    height: 100px;
   }
 
   .loader-content .orb {
-    width: 55px;
-    height: 55px;
+    width: 50px;
+    height: 50px;
   }
 
   .loader-content .orb-ring {
+    width: 75px;
+    height: 75px;
+  }
+
+  .loader-content .orb-pulse {
+    width: 90px;
+    height: 90px;
+  }
+
+  .loader-title {
+    font-size: clamp(1.5rem, 1.2vw + 1rem, 2rem);
+    max-width: 500px;
+  }
+}
+
+@media (max-width: 640px) {
+  .loader-content .orb-wrapper {
+    width: 90px;
+    height: 90px;
+  }
+
+  .loader-content .orb {
+    width: 45px;
+    height: 45px;
+  }
+
+  .loader-content .orb-ring {
+    width: 68px;
+    height: 68px;
+  }
+
+  .loader-content .orb-pulse {
+    width: 82px;
+    height: 82px;
+  }
+
+  .loader-title {
+    font-size: clamp(1.35rem, 1vw + 0.9rem, 1.8rem);
+    max-width: 450px;
+  }
+}
+
+@media (max-width: 480px) {
+  .loader-content .orb-wrapper {
     width: 80px;
     height: 80px;
   }
 
-  .loader-content .orb-pulse {
-    width: 95px;
-    height: 95px;
+  .loader-content .orb {
+    width: 40px;
+    height: 40px;
   }
 
+  .loader-content .orb-ring {
+    width: 60px;
+    height: 60px;
+  }
+
+  .loader-content .orb-pulse {
+    width: 75px;
+    height: 75px;
+  }
+
+  .loader-title {
+    font-size: clamp(1.2rem, 0.85vw + 0.8rem, 1.6rem);
+    max-width: 400px;
+  }
 }
 
 .level-hint {
